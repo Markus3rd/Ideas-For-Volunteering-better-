@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact — IdeaBridge</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="header"><div class="logo">IdeaBridge</div></header>
+  <nav class="nav">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="ideas.html">Ideas</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <main class="container">
+    <section>
+      <h2>Contact Us</h2>
+      <div style="display:grid; grid-template-columns: 1fr 380px; gap:18px; align-items:start;">
+        <div class="contact-card">
+          <form id="contactForm">
+            <div class="form-row">
+              <div style="flex:1">
+                <label for="name">Your Name</label>
+                <input id="name" type="text" placeholder="e.g. Timothy">
+              </div>
+              <div style="width:200px">
+                <label for="role">I am a</label>
+                <select id="role">
+                  <option>Student</option>
+                  <option>Teacher</option>
+                  <option>Volunteer</option>
+                  <option>Organization</option>
+                </select>
+              </div>
+            </div>
+            <label for="email">Email</label>
+            <input id="email" type="email" placeholder="you@example.com">
+            <label for="subject">Subject</label>
+            <input id="subject" type="text" placeholder="Project title or question">
+            <label for="message">Message</label>
+            <textarea id="message" rows="6" placeholder="Tell us about your idea..."></textarea>
+            <div style="display:flex; gap:10px; align-items:center; margin-top:8px;">
+              <button class="btn" type="submit">Send Message</button>
+              <div class="meta">Or email us: <a href="mailto:ideabridge@example.com">ideabridge@example.com</a></div>
+            </div>
+          </form>
+        </div>
+
+        <aside class="contact-card">
+          <h3>Contact Info</h3>
+          <p><strong>Email:</strong> ideabridge@example.com</p>
+          <p><strong>Phone:</strong> +60 12-345 6789</p>
+          <p><strong>Location:</strong> Kuala Lumpur, Malaysia</p>
+          <p><strong>Follow:</strong> <a href="https://github.com/ideabridge" target="_blank">GitHub</a> • <a href="#" target="_blank">Instagram</a></p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>© 2025 IdeaBridge</div>
+  </footer>
+
+<script src="assets/main.js"></script>
+</body>
+</html>
